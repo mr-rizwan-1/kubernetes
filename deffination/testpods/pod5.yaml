@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: pod5-nginx
+  # namespace: test
+  labels:
+    app: web-app
+    Project: PraticeTask
+
+spec:
+  containers:
+  - name: pod5-nginx
+    image: nginx
+    ports:
+    - containerPort: 80

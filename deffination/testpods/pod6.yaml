@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: pod6-nginx-clusterip
+  labels:
+    app: web-app
+    Project: PracticeTaskClusterIP
+
+spec:
+  containers:
+  - name: pod6-nginx-clusterip
+    image: nginx
+    ports:
+    - containerPort: 80

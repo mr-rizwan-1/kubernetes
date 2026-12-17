@@ -1,0 +1,16 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: pod4-nginx
+ # namespace: dev
+  labels:
+    App: nginx
+    Project: PraticeTask
+    Test: Create_Pods_with_the_namespace_dev-test
+
+spec:
+  containers:
+  - name: pod4-nginx
+    image: nginx
+    ports:
+    - containerPort: 80

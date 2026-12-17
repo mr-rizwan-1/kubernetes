@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: my-service
+  namespace: default
+spec:
+  type: ClusterIP            # Service Type: ClusterIP, NodePort, ya LoadBalancer
+  selector:
+    app: nginx               # Pod ke labels se match karega
+  ports:
+  - protocol: TCP
+    port: 80                 # Service ka apna port (jispar request aayegi)
+    targetPort: 80           # Container ka internal port (jahan traffic forward hoga)

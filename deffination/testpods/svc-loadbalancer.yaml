@@ -1,0 +1,16 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: lb-service
+  namespace: dev
+  labels:
+    Project: PracticeTask
+
+spec:
+  type: LoadBalancer
+  selector:
+    app: web
+
+  ports:
+  - port: 80
+    targetPort: 8080
